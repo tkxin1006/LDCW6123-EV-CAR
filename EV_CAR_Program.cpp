@@ -7,7 +7,7 @@
 using namespace std;
 
 // ==========================================
-// CONSTANTS
+// Constants
 // ==========================================
 const double HOME_PRICE = 0.58;
 const double FAST_PRICE = 1.50;
