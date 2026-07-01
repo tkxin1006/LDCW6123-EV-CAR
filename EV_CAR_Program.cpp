@@ -31,7 +31,7 @@ struct EV {
 };
 
 // ==========================================
-// GLOBAL DATABASE
+// Global Database
 // ==========================================
 const int DB_SIZE = 8;
 EV evDatabase[DB_SIZE] = {
@@ -46,7 +46,7 @@ EV evDatabase[DB_SIZE] = {
 };
 
 // ==========================================
-// FUNCTION PROTOTYPES
+// Function Prototypes
 // ==========================================
 void displayHeader(string title);
 void clearScreen();
@@ -58,7 +58,7 @@ void monthlyCostComparison();
 void aboutEV();
 
 // ==========================================
-// MAIN FUNCTION
+// Main Function
 // ==========================================
 int main() {
     int choice;
@@ -108,7 +108,7 @@ int main() {
 }
 
 // ==========================================
-// HELPER FUNCTIONS
+// Helper Functions
 // ==========================================
 void displayHeader(string title) {
     cout << "\n==================================================\n";
