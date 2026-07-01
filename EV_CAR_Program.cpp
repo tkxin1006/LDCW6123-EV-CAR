@@ -397,7 +397,7 @@ void monthlyCostComparison() {
 }
 
 // ==========================================
-// OPTION 5: ABOUT
+// OPTION 5: About
 // ==========================================
 void aboutEV() {
     displayHeader("ABOUT ELECTRIC VEHICLES");
