@@ -354,7 +354,7 @@ void chargingTimeCalculator() {
 }
 
 // ==========================================
-// OPTION 4: MONTHLY COST COMPARISON
+// OPTION 4: Monthly Cost Comparison
 // ==========================================
 void monthlyCostComparison() {
     displayHeader("MONTHLY COST COMPARISON");
