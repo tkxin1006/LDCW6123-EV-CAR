@@ -283,7 +283,7 @@ void evPurchaseAdvisor() {
 }
 
 // ==========================================
-// OPTION 3: CHARGING TIME CALCULATOR
+// OPTION 3: Charging Time Calculator
 // ==========================================
 void chargingTimeCalculator() {
     displayHeader("CHARGING TIME CALCULATOR");
