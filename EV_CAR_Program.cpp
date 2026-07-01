@@ -131,7 +131,7 @@ int selectFromDatabase() {
 }
 
 // ==========================================
-// OPTION 1: SMART TRIP PLANNER
+// OPTION 1: Smart Trip Planner
 // ==========================================
 void smartTripPlanner() {
     displayHeader("SMART TRIP PLANNER");
@@ -224,7 +224,7 @@ void smartTripPlanner() {
 }
 
 // ==========================================
-// OPTION 2: EV PURCHASE ADVISOR
+// OPTION 2: EV Purchase Advisor
 // ==========================================
 void evPurchaseAdvisor() {
     displayHeader("EV PURCHASE ADVISOR");
