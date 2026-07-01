@@ -18,7 +18,7 @@ const double HOME_CHARGER = 7.0;       // kW
 const double FAST_CHARGER = 60.0;      // kW
 
 // ==========================================
-// STRUCTURES
+// Structures
 // ==========================================
 struct EV {
     string model;
